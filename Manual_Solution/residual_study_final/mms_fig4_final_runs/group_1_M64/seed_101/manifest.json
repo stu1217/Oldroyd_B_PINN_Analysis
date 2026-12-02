@@ -1,0 +1,62 @@
+{
+  "group": 1,
+  "seed": 101,
+  "grid": [
+    4,
+    4,
+    4
+  ],
+  "counts": {
+    "M_int": 64,
+    "M_D": 48,
+    "M_N": 16,
+    "M_init": 16
+  },
+  "config": {
+    "rho": 1.0,
+    "eta_s": 0.1,
+    "eta_p": 0.9,
+    "lam": 1.0,
+    "alpha": 0.001,
+    "length": 1.0,
+    "height": 1.0,
+    "T": 1.0,
+    "U0": 0.4,
+    "amp_u": 0.25,
+    "amp_B": 0.05,
+    "amp_p": 0.02,
+    "hidden": 128,
+    "nx": 4,
+    "ny": 4,
+    "nt": 4,
+    "epochs": 1000,
+    "chunk": 5000,
+    "lr": 0.001,
+    "w_mom": 1.0,
+    "w_const": 1.0,
+    "w_div": 1.0,
+    "w_u_D": 10.0,
+    "w_B_D": 10.0,
+    "w_B_N": 10.0,
+    "w_traction": 10.0,
+    "w_init_u": 10.0,
+    "w_init_B": 10.0,
+    "seed": 101,
+    "log_every": 100,
+    "save_every": 500,
+    "eval_nx": 151,
+    "eval_ny": 151,
+    "outdir": "mms_midpoint_results",
+    "device": "auto",
+    "dtype": "float32",
+    "cholesky_epsilon": 1e-05,
+    "resume": ""
+  },
+  "optimizer_settings": {
+    "adam_steps": 50000,
+    "adam_lr": 0.001,
+    "lbfgs_steps": 20000,
+    "lbfgs_lr": 0.5
+  },
+  "model_selection": "LAST MODEL (never best checkpoint)"
+}

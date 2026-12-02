@@ -1,0 +1,20 @@
+{
+  "group": 3,
+  "seed": 103,
+  "grid": [
+    8,
+    8,
+    8
+  ],
+  "M_int": 512,
+  "adam_done": 50000,
+  "lbfgs_done": 20000,
+  "lbfgs_effective": 20000,
+  "lbfgs_closure_total": 40047,
+  "adam_requested": 50000,
+  "lbfgs_requested": 20000,
+  "early_stopped": false,
+  "final_loss": 1.7119151190886603e-05,
+  "model_checkpoint": "checkpoint_last.pth",
+  "model_selection": "LAST OPTIMIZER STATE ONLY"
+}

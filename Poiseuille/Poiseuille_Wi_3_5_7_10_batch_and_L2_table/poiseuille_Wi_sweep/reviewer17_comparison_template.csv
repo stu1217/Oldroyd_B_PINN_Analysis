@@ -1,0 +1,16 @@
+﻿Wi,Method,u_relative_L2,tau_xx_relative_L2,tau_xy_relative_L2,training_seconds,solve_seconds,hardware,mesh_or_collocation,status,notes
+1,Proposed PINN,0.004592345439562314,0.012052887840691123,0.0019363645604757098,,,,20736,complete,Time only populated if fully measured
+1,Plain PINN,,,,,,,,NOT COMPUTED,Run a separate fair numerical baseline. No synthetic values.
+1,FEM/FVM,,,,,,,,NOT COMPUTED,Run a separate fair numerical baseline. No synthetic values.
+3,Proposed PINN,0.01897035841731815,0.015411468037010382,0.003310486161193559,4523.664192311466,,,20736,complete,Time only populated if fully measured
+3,Plain PINN,,,,,,,,NOT COMPUTED,Run a separate fair numerical baseline. No synthetic values.
+3,FEM/FVM,,,,,,,,NOT COMPUTED,Run a separate fair numerical baseline. No synthetic values.
+5,Proposed PINN,0.058291978661145744,0.03772562360508071,0.01666894769678035,4454.507082929835,,,20736,complete,Time only populated if fully measured
+5,Plain PINN,,,,,,,,NOT COMPUTED,Run a separate fair numerical baseline. No synthetic values.
+5,FEM/FVM,,,,,,,,NOT COMPUTED,Run a separate fair numerical baseline. No synthetic values.
+7,Proposed PINN,0.13560252055117009,0.07586926460740996,0.03805113729693108,4450.758790589869,,,20736,complete,Time only populated if fully measured
+7,Plain PINN,,,,,,,,NOT COMPUTED,Run a separate fair numerical baseline. No synthetic values.
+7,FEM/FVM,,,,,,,,NOT COMPUTED,Run a separate fair numerical baseline. No synthetic values.
+10,Proposed PINN,0.14278700065994626,0.08358198588455563,0.04929091250511089,4475.048589602113,,,20736,complete,Time only populated if fully measured
+10,Plain PINN,,,,,,,,NOT COMPUTED,Run a separate fair numerical baseline. No synthetic values.
+10,FEM/FVM,,,,,,,,NOT COMPUTED,Run a separate fair numerical baseline. No synthetic values.

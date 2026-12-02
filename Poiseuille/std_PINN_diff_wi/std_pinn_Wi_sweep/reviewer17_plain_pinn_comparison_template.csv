@@ -1,0 +1,16 @@
+﻿Wi,Method,u_relative_L2,tau_xx_relative_L2,tau_xy_relative_L2,training_seconds,solve_seconds,hardware,trainable_parameters,mesh_or_collocation,status,notes
+1,Proposed PINN,,,,,,,,,NOT COMPUTED,Fill with real independently measured results
+1,Plain PINN,0.004003624180280315,0.024068075465424797,0.005084765179085581,6071.659463092685,,,202026,20736,complete,"No Cholesky, direct symmetric B; time only when fully measured"
+1,FEM/FVM,,,,,,,,,NOT COMPUTED,Fill with real independently measured results
+3,Proposed PINN,,,,,,,,,NOT COMPUTED,Fill with real independently measured results
+3,Plain PINN,0.031751149874255605,0.021001911634368674,0.005719412406559004,6085.797619784251,,,202026,20736,complete,"No Cholesky, direct symmetric B; time only when fully measured"
+3,FEM/FVM,,,,,,,,,NOT COMPUTED,Fill with real independently measured results
+5,Proposed PINN,,,,,,,,,NOT COMPUTED,Fill with real independently measured results
+5,Plain PINN,0.2938965206453339,0.061908243416920014,0.03361885218493133,6103.805041661486,,,202026,20736,complete,"No Cholesky, direct symmetric B; time only when fully measured"
+5,FEM/FVM,,,,,,,,,NOT COMPUTED,Fill with real independently measured results
+7,Proposed PINN,,,,,,,,,NOT COMPUTED,Fill with real independently measured results
+7,Plain PINN,0.1731983828566232,0.10513209389543039,0.07053060483454221,6110.053398365155,,,202026,20736,complete,"No Cholesky, direct symmetric B; time only when fully measured"
+7,FEM/FVM,,,,,,,,,NOT COMPUTED,Fill with real independently measured results
+10,Proposed PINN,,,,,,,,,NOT COMPUTED,Fill with real independently measured results
+10,Plain PINN,0.3457817727579969,0.09093541957637614,0.037175389104888046,6105.921172233298,,,202026,20736,complete,"No Cholesky, direct symmetric B; time only when fully measured"
+10,FEM/FVM,,,,,,,,,NOT COMPUTED,Fill with real independently measured results

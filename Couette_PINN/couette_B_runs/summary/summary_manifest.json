@@ -1,0 +1,13 @@
+{
+  "n_runs": 3,
+  "n_observations": 75,
+  "record_every": 2000,
+  "adam_steps": 50000,
+  "test_grid": [
+    151,
+    151
+  ],
+  "T": 2,
+  "error": "terminal kinetic energy + conformation relative entropy; no time integration",
+  "statistics": "Within-run checkpoints are correlated; slopes are descriptive only; no regression lines plotted."
+}

@@ -1,0 +1,39 @@
+{
+  "source_sha256": {
+    "reference/poiseuille_field_data.npz": "f103ccfdb44b2fb0736e03fb9e2b57312664f25942839bcf5e531f6cf9f1cac5",
+    "poiseuille_spatial/results/M3_Wi1_T2_20261127_164305_bfdd08a9/final_state.h5": "5c22568fbc4e07d87144f667e59bad2346f22719f3a299ca237447fe5db8a2aa",
+    "poiseuille_spatial/results/M3_Wi1_T2_20261127_164305_bfdd08a9/final_state_metadata.json": "914dae87f1c23ede8f3fac3af2ed8cceb9762cd355585f1857441469c2147507"
+  },
+  "x": 3.0,
+  "fem_time": 1.9999999999998905,
+  "fem_Wi_code": 1.0,
+  "fem_Wi_H": 0.1,
+  "reference_points": 101,
+  "fem_marker_count_per_panel": 21,
+  "reference_arrays": [
+    "u_exact",
+    "u_pred",
+    "tau_xx_exact",
+    "tau_xx_pred",
+    "tau_xy_exact",
+    "tau_xy_pred"
+  ],
+  "fem_stress": "eta_p/Wi_code*(exp(psi)-I); no rescaling",
+  "fem_wall_center_wall": [
+    [
+      -1.9732453006116207e-18,
+      0.28801355688950325,
+      0.36000575589090317
+    ],
+    [
+      0.09999981871975176,
+      -9.98173170618788e-07,
+      -9.572258191892008e-09
+    ],
+    [
+      -3.653761283543479e-18,
+      0.28801347019102147,
+      -0.3600056897254102
+    ]
+  ]
+}

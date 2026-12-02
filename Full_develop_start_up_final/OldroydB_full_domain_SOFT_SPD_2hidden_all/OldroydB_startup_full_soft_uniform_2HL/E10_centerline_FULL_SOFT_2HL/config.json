@@ -1,0 +1,65 @@
+{
+  "E": 10.0,
+  "Tmax": 8.0,
+  "beta": 0.1111111111111111,
+  "G": 3.0,
+  "hidden": 128,
+  "depth": 2,
+  "ny": 48,
+  "time_slices": [
+    [
+      0.0,
+      0.015,
+      24
+    ],
+    [
+      0.015,
+      0.08,
+      36
+    ],
+    [
+      0.08,
+      0.5,
+      56
+    ],
+    [
+      0.5,
+      2.0,
+      44
+    ],
+    [
+      2.0,
+      8.0,
+      36
+    ]
+  ],
+  "adam_steps": 50000,
+  "adam_lr": 0.001,
+  "lbfgs_steps": 20000,
+  "lbfgs_lr": 0.5,
+  "lbfgs_history": 30,
+  "lbfgs_patience": 0,
+  "chunk": 20000,
+  "w1": 1.0,
+  "w2": 1.0,
+  "w3": 1.0,
+  "w4": 1.0,
+  "w5": 1.0,
+  "w6": 1.0,
+  "normal_weight": 1.0,
+  "spd_offset": -5.0,
+  "focus_strength": 0.0,
+  "focus_tau": 0.3,
+  "seed": 42,
+  "device": "cuda",
+  "adam_dtype": "float32",
+  "lbfgs_dtype": "float64",
+  "log_every": 200,
+  "save_every": 1000,
+  "lbfgs_log_every": 5,
+  "lbfgs_save_every": 25,
+  "outdir": "E10_centerline_FULL_SOFT_2HL",
+  "resume": "",
+  "eval_only": false,
+  "reference_modes": 384
+}

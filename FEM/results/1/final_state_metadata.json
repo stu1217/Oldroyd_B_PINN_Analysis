@@ -1,0 +1,23 @@
+{
+  "C0": 1.0,
+  "T": 2.0,
+  "Wi": 1.0,
+  "beta": 0.9,
+  "delta_t": 0.001,
+  "eta_p": 0.9,
+  "eta_s": 0.09999999999999998,
+  "nx": 96,
+  "ny": 16,
+  "pressure_components": 1,
+  "pressure_degree": 1,
+  "psi_components": 3,
+  "psi_degree": 2,
+  "quadrature_degree": 8,
+  "r": 1.0725809436762792,
+  "rho": 0.1,
+  "step": 2000,
+  "theta": 0.1,
+  "time": 1.9999999999998905,
+  "velocity_components": 2,
+  "velocity_degree": 2
+}
